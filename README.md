@@ -4,3 +4,5 @@
 2. [Работа с сетью](https://github.com/alexandreevich/linux_checklist/blob/main/network_checklist.md)
 3. [Вычитка логов](https://github.com/alexandreevich/linux_checklist/blob/main/read_logs.md)
 4. [Docker](https://github.com/alexandreevich/linux_checklist/blob/main/docker.md)
+5. [Ansible](https://github.com/alexandreevich/linux_checklist/blob/main/ansible.md)
+6. [ClearML](https://github.com/alexandreevich/linux_checklist/blob/main/clearml.md)
